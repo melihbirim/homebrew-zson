@@ -1,9 +1,10 @@
 class Zson < Formula
   desc "Fast command-line tool for querying JSON/NDJSON files using MongoDB syntax"
   homepage "https://github.com/melihbirim/zson"
-  url "https://github.com/melihbirim/zson/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "e6de708a675e026cb1dcde721af5ab9804e7c6aac0e0c9760468c43dfa31ebbb"
-  version "0.2.1"
+  url "https://github.com/melihbirim/zson/archive/refs/tags/v0.2.2.tar.gz"
+  sha256 "ce3009c38c11b7e6e71715cdcb6db8ece633f2c2c2ede951fcdf94dab5144a5e"
+  version "0.2.2"
+  
   
   license "MIT"
   head "https://github.com/melihbirim/zson.git", branch: "main"
